@@ -76,5 +76,18 @@
     "yt_url": "",
     "upload_date": "20260629",
     "added_at": "2026-07-02T09:36:38.208638+00:00"
+  },
+  {
+    "yt_id": "oatm-ep-1-v1-vimeo-1251100759",
+    "title": "OATM Ep 1 v1 (Vimeo review cut)",
+    "description": "Audio from the Vimeo review cut OATM_EP_1_v1. Added 12/3/26.",
+    "uploader": "Garrison Lovely",
+    "duration_seconds": 6419,
+    "audio_url": "https://pub-51495ffc2fcc49d1a6b45df402efbc56.r2.dev/audio/oatm-ep-1-v1-vimeo-1251100759.mp3",
+    "audio_size_bytes": 77036974,
+    "thumbnail_url": "",
+    "yt_url": "",
+    "upload_date": "",
+    "added_at": "2026-12-04T16:13:16.000515+00:00"
   }
 ]

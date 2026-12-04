@@ -8,7 +8,7 @@
     <link>https://yt-pod-feed.netlify.app/</link>
     <description>A personal podcast feed of YouTube videos extracted as audio.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 02 Jul 2026 09:36:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:13:16 +0000</lastBuildDate>
     <itunes:author>Garrison Lovely</itunes:author>
     <itunes:summary>A personal podcast feed of YouTube videos extracted as audio.</itunes:summary>
     <itunes:owner>
@@ -19,6 +19,22 @@
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://yt-pod-feed.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>OATM Ep 1 v1 (Vimeo review cut)</title>
+      
+      <description><![CDATA[Channel: Garrison Lovely
+
+---
+
+Audio from the Vimeo review cut OATM_EP_1_v1. Added 12/3/26.]]></description>
+      <pubDate>Fri, 04 Dec 2026 16:13:16 +0000</pubDate>
+      <guid isPermaLink="false">oatm-ep-1-v1-vimeo-1251100759</guid>
+      <enclosure url="https://pub-51495ffc2fcc49d1a6b45df402efbc56.r2.dev/audio/oatm-ep-1-v1-vimeo-1251100759.mp3" length="77036974" type="audio/mpeg"/>
+      <itunes:duration>6419</itunes:duration>
+      <itunes:author>Garrison Lovely</itunes:author>
+      
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>AI &amp; the Left test ep w/ Cassie Pritchard (6/29/26)</title>
       
